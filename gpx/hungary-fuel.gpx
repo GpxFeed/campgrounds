@@ -5,8 +5,8 @@ xsi:schemaLocation="http://www.topografix.com/GPX/1/1 http://www.topografix.com/
 version="1.1" creator="togpx">
   <metadata>
     <desc>licenses - "osm3s": { "timestamp_osm_base":
-    "2026-08-01T13:24:21Z", "timestamp_areas_base":
-    "2026-05-12T07:36:16Z", "copyright": "The data included in this
+    "2026-09-01T12:54:39Z", "timestamp_areas_base":
+    "2026-08-31T18:31:53Z", "copyright": "The data included in this
     document is from www.openstreetmap.org. The data is made
     available under ODbL." } // SRTM: { Elevation data missing in
     OSM was added by the NASA Shuttle Radar Topography Mission as
@@ -1418,9 +1418,12 @@ version="1.1" creator="togpx">
     payment:maestro=yes; payment:mastercard=yes;
     payment:mastercard_contactless=yes;
     payment:mastercard_electronic=yes; payment:visa=yes;
-    payment:visa_electron=yes; rent:lpg_bottles=yes; restaurant=no;
-    source=import,website; source:date=2025-01-07; truck=yes;
-    id=node/348038162</desc>
+    payment:visa_electron=yes; post_office=post_partner;
+    post_office:brand=GLS; post_office:brand:wikidata=Q366182;
+    post_office:parcel_from=yes; post_office:parcel_to=yes;
+    post_office:ref=7523-AVIAKAPO01; ref=20; rent:lpg_bottles=yes;
+    restaurant=no; source=import,website; source:date=2025-11-05;
+    truck=yes; id=node/348038162</desc>
     <link href="https://www.avia.hu/toltoallomas/?id=20"></link>
   </wpt>
   <wpt lat="48.2965127" lon="20.4201234">
@@ -3333,7 +3336,7 @@ version="1.1" creator="togpx">
     contact:linkedin=https://www.linkedin.com/company/omv;
     contact:twitter=omv; contact:website=https://www.omv.hu;
     contact:youtube=https://www.youtube.com/user/omvofficial;
-    fuel:GTL_diesel=yes; fuel:diesel=yes; fuel:lpg=yes;
+    fuel:GTL_diesel=yes; fuel:diesel=yes; fuel:lpg=no;
     fuel:octane_100=yes; fuel:octane_95=yes; name=OMV;
     opening_hours=Mo-Su 06:00-22:00, PH off; operator=OMV Hungária
     Kft.; operator:addr=1117 Budapest, Október huszonharmadika utca
@@ -4788,12 +4791,12 @@ version="1.1" creator="togpx">
     <desc>amenity=fuel; fuel:diesel=yes; fuel:octane_95=yes;
     name=Éva tank; id=node/1704141788</desc>
   </wpt>
-  <wpt lat="47.5438994" lon="19.2165849">
+  <wpt lat="47.5438683" lon="19.2165142">
     <ele>169</ele>
-    <name>Üzemanyagtöltő állomás</name>
-    <desc>alt_name=BSS Oil Benzinkút; amenity=fuel;
-    fuel:diesel=yes; fuel:octane_95=yes; fuel:octane_98=yes;
-    name=Üzemanyagtöltő állomás; operator=BBS Oil;
+    <name>BSS Oil</name>
+    <desc>addr:city=Csömör; addr:postcode=2141; amenity=fuel;
+    brand=BSS Oil; fuel:diesel=yes; fuel:octane_95=yes;
+    fuel:octane_98=yes; name=BSS Oil; operator=BBS Oil;
     self_service=yes; id=node/1704152398</desc>
   </wpt>
   <wpt lat="47.5349427" lon="19.1806111">
@@ -5297,7 +5300,7 @@ version="1.1" creator="togpx">
     <desc>addr:city=Fonyód; addr:postcode=8640; addr:street=József
     Attila utca; air_conditioning=yes; amenity=fuel; brand=MOL;
     brand:wikidata=Q549181; brand:wikipedia=hu:MOL Magyar Olaj- és
-    Gázipari Nyrt.; compressed_air=yes;
+    Gázipari Nyrt.; check_date=2026-08-22; compressed_air=yes;
     contact:facebook=https://www.facebook.com/mol.magyarorszag/;
     contact:instagram=https://www.instagram.com/mol.magyarorszag/;
     contact:website=https://www.mol.hu;
@@ -5734,8 +5737,8 @@ version="1.1" creator="togpx">
   <wpt lat="47.2533257" lon="19.3270189">
     <ele>111</ele>
     <name>MOL</name>
-    <desc>amenity=fuel; brand=MOL; name=MOL;
-    website=https://mol.hu/; id=node/2007144522</desc>
+    <desc>amenity=fuel; brand=MOL; brand:wikidata=Q549181;
+    name=MOL; website=https://mol.hu/; id=node/2007144522</desc>
     <link href="https://mol.hu/"></link>
   </wpt>
   <wpt lat="47.3745703" lon="19.3630593">
@@ -6023,9 +6026,13 @@ version="1.1" creator="togpx">
   <wpt lat="46.7871848" lon="17.2137553">
     <ele>118</ele>
     <name>M. Petrol</name>
-    <desc>amenity=fuel; brand=M. Petrol; fuel:diesel=yes;
-    fuel:e85=yes; fuel:lpg=yes; fuel:octane_95=yes; name=M. Petrol;
+    <desc>addr:street=Napfény sor; amenity=fuel; brand=M. Petrol;
+    check_date=2026-08-14; check_date:opening_hours=2026-08-14;
+    fuel:diesel=yes; fuel:e85=yes; fuel:lpg=yes;
+    fuel:octane_95=yes; name=M. Petrol; opening_hours=Mo-Su
+    06:00-22:00; website=http://mpetrol.hu;
     id=node/2137811064</desc>
+    <link href="http://mpetrol.hu"></link>
   </wpt>
   <wpt lat="46.7916446" lon="17.2009349">
     <ele>111</ele>
@@ -6033,17 +6040,18 @@ version="1.1" creator="togpx">
     <desc>addr:city=Hévíz; addr:postcode=8372; addr:street=Hévízi
     út; air_conditioning=yes; amenity=fuel; brand=MOL;
     brand:wikidata=Q549181; brand:wikipedia=hu:MOL Magyar Olaj- és
-    Gázipari Nyrt.; compressed_air=yes;
+    Gázipari Nyrt.; check_date=2026-08-14;
+    check_date:opening_hours=2026-08-14; compressed_air=yes;
     contact:facebook=https://www.facebook.com/mol.magyarorszag/;
     contact:instagram=https://www.instagram.com/mol.magyarorszag/;
     contact:website=https://www.mol.hu;
     contact:youtube=https://www.youtube.com/user/molgrouptv;
     food=yes; fuel:GTL_diesel=yes; fuel:adblue=no; fuel:diesel=yes;
     fuel:lpg=yes; fuel:octane_100=yes; fuel:octane_95=yes;
-    name=MOL; operator=MOL Nyrt.; operator:addr=1117 Budapest,
-    Dombóvári út 28.; payment:cash=yes; payment:contactless=yes;
-    payment:maestro=yes; payment:mastercard=yes;
-    payment:mastercard_contactless=yes;
+    name=MOL; opening_hours=Mo-Su 07:00-21:00; operator=MOL Nyrt.;
+    operator:addr=1117 Budapest, Dombóvári út 28.;
+    payment:cash=yes; payment:contactless=yes; payment:maestro=yes;
+    payment:mastercard=yes; payment:mastercard_contactless=yes;
     payment:mastercard_electronic=yes; payment:visa=yes;
     payment:visa_electron=yes; ref:HU:company=01-10-041683;
     ref:HU:vatin=10625790-4-44; rent:lpg_bottles=yes;
@@ -9332,7 +9340,7 @@ version="1.1" creator="togpx">
     id=node/3465206607</desc>
     <link href="http://turistautak.hu/poi.php?id=103550"></link>
   </wpt>
-  <wpt lat="47.315468" lon="18.97703">
+  <wpt lat="47.3152565" lon="18.9774804">
     <ele>96</ele>
     <name>AVIA - benzinkút</name>
     <desc>amenity=fuel; brand=Avia; brand:wikidata=Q300147;
@@ -9374,7 +9382,8 @@ version="1.1" creator="togpx">
     addr:postcode=8460; addr:street=Pápai utca;
     air_conditioning=yes; amenity=fuel; brand=MOL;
     brand:wikidata=Q549181; brand:wikipedia=hu:MOL Magyar Olaj- és
-    Gázipari Nyrt.; check_date=2025-07-30; compressed_air=yes;
+    Gázipari Nyrt.; check_date=2026-08-20;
+    check_date:opening_hours=2026-08-20; compressed_air=yes;
     contact:facebook=https://www.facebook.com/mol.magyarorszag/;
     contact:instagram=https://www.instagram.com/mol.magyarorszag/;
     contact:website=https://www.mol.hu;
@@ -9751,19 +9760,6 @@ version="1.1" creator="togpx">
     wheelchair=no; id=node/3479941514</desc>
     <link href="https://www.orlen.hu/"></link>
   </wpt>
-  <wpt lat="46.8567728" lon="16.7897358">
-    <ele>152</ele>
-    <name>Molnár Tank</name>
-    <desc>addr:city=Teskánd; addr:housenumber=38;
-    addr:postcode=8900; addr:street=Teskándi út; amenity=fuel;
-    brand=Independent; fuel:biodiesel=no; fuel:diesel=yes;
-    fuel:e85=yes; fuel:octane_95=yes; name=Molnár Tank;
-    opening_hours=Mo-Su 06:00-22:00; payment:coins=yes;
-    payment:credit_cards=no; payment:cryptocurrencies=no;
-    payment:debit_cards=no; payment:electronic_purses=no;
-    payment:notes=yes; url=http://turistautak.hu/poi.php?id;
-    id=node/3479941515</desc>
-  </wpt>
   <wpt lat="47.766146" lon="19.69794">
     <ele>126</ele>
     <name>node/3479961270</name>
@@ -10072,7 +10068,7 @@ version="1.1" creator="togpx">
     id=node/3488480201</desc>
     <link href="http://turistautak.hu/poi.php?id=103511"></link>
   </wpt>
-  <wpt lat="47.9088485" lon="20.9465789">
+  <wpt lat="47.9089415" lon="20.9464239">
     <ele>96</ele>
     <name>node/3488481125</name>
     <desc>amenity=fuel; source=turistautak.hu;
@@ -10214,14 +10210,10 @@ version="1.1" creator="togpx">
     id=node/3490706164</desc>
     <link href="http://turistautak.hu/poi.php?id=140382"></link>
   </wpt>
-  <wpt lat="48.115598" lon="21.930393">
+  <wpt lat="48.1156334" lon="21.9304145">
     <ele>99</ele>
-    <name>node/3490724528</name>
-    <desc>amenity=fuel; fixme=resurvey (source was old);
-    source=turistautak.hu; source:date=2009-02-23;
-    url=http://turistautak.hu/poi.php?id=58549;
-    id=node/3490724528</desc>
-    <link href="http://turistautak.hu/poi.php?id=58549"></link>
+    <name>O plus</name>
+    <desc>amenity=fuel; name=O plus; id=node/3490724528</desc>
   </wpt>
   <wpt lat="47.3431445" lon="18.7459783">
     <ele>116</ele>
@@ -12331,10 +12323,10 @@ version="1.1" creator="togpx">
     contact:website=https://www.avia.hu/toltoallomas/?id=99;
     contact:youtube=https://www.youtube.com/channel/UCjvjkjf2RgmKBuTnKSXk-Rg;
     food=no; fuel:diesel=yes; fuel:e85=no; fuel:lpg=yes;
-    fuel:octane_95=yes; fuel:octane_98=no; name=Avia; operator=AVIA
-    Hungária Kft.; payment:cash=yes; payment:contactless=yes;
-    payment:maestro=yes; payment:mastercard=yes;
-    payment:mastercard_contactless=yes;
+    fuel:octane_95=yes; fuel:octane_98=no; name=Avia;
+    operator=Zsonikó Kft.; payment:cash=yes;
+    payment:contactless=yes; payment:maestro=yes;
+    payment:mastercard=yes; payment:mastercard_contactless=yes;
     payment:mastercard_electronic=yes; payment:visa=yes;
     payment:visa_electron=yes; ref=99; rent:lpg_bottles=yes;
     restaurant=no; source=website,import; source:date=2025-11-05;
@@ -12844,7 +12836,7 @@ version="1.1" creator="togpx">
     addr:postcode=6932; addr:street=M43; air_conditioning=yes;
     amenity=fuel; brand=MOL; brand:wikidata=Q549181;
     brand:wikipedia=hu:MOL Magyar Olaj- és Gázipari Nyrt.;
-    compressed_air=yes;
+    check_date=2026-08-22; compressed_air=yes;
     contact:facebook=https://www.facebook.com/mol.magyarorszag/;
     contact:instagram=https://www.instagram.com/mol.magyarorszag/;
     contact:website=https://www.mol.hu;
@@ -13097,9 +13089,15 @@ version="1.1" creator="togpx">
   </wpt>
   <wpt lat="46.7781667" lon="17.1824403">
     <ele>114</ele>
-    <name>MOBIL Petrol</name>
-    <desc>amenity=fuel; brand=Mobil; brand:wikidata=Q109676002;
-    name=MOBIL Petrol; id=node/9796980701</desc>
+    <name>M. Petrol</name>
+    <desc>addr:city=Alsópáhok; addr:housenumber=14;
+    addr:postcode=8394; addr:street=Hévizi utca; amenity=fuel;
+    check_date=2026-08-14; check_date:opening_hours=2026-08-14;
+    fuel:diesel_b7=yes; fuel:diesel_extra=yes; fuel:lpg=yes;
+    fuel:octane_100=yes; fuel:octane_95=yes; name=M. Petrol;
+    opening_hours=Mo-Su 06:00-22:00; toilets=yes;
+    website=http://mpetrol.hu; id=node/9796980701</desc>
+    <link href="http://mpetrol.hu"></link>
   </wpt>
   <wpt lat="46.4435618" lon="18.7798427">
     <ele>99</ele>
@@ -13249,7 +13247,7 @@ version="1.1" creator="togpx">
     <desc>amenity=fuel; fuel:diesel=yes; fuel:octane_95=yes;
     name=Tankomata; opening_hours=24/7; id=node/10917059105</desc>
   </wpt>
-  <wpt lat="46.7744303" lon="17.2771192">
+  <wpt lat="46.774697" lon="17.2769394">
     <ele>127</ele>
     <name>Oranges</name>
     <desc>amenity=fuel; brand=Oranges; name=Oranges;
@@ -13397,13 +13395,13 @@ version="1.1" creator="togpx">
     <name>Patak-Tank</name>
     <desc>amenity=fuel; name=Patak-Tank; id=node/11335498555</desc>
   </wpt>
-  <wpt lat="47.016467" lon="19.5730262">
+  <wpt lat="47.0165176" lon="19.572966">
     <ele>134</ele>
-    <name>Mobil Petrol Benzinkút</name>
+    <name>Mobil Petrol</name>
     <desc>addr:city=Lajosmizse; addr:housenumber=225;
     addr:postcode=6050; addr:street=Dózsa György út; amenity=fuel;
-    brand=MPetrol; name=Mobil Petrol Benzinkút; self_service=yes;
-    toilets=yes; id=node/11340713251</desc>
+    brand=Mobil; brand:wikidata=Q109676002; name=Mobil Petrol;
+    self_service=yes; toilets=yes; id=node/11340713251</desc>
   </wpt>
   <wpt lat="46.53155" lon="20.88311">
     <ele>93</ele>
@@ -13460,31 +13458,6 @@ version="1.1" creator="togpx">
     post_office:brand=GLS; post_office:brand:wikidata=Q366182;
     post_office:parcel_from=yes; post_office:parcel_to=yes;
     post_office:ref=8330-CSOMAGPONT; id=node/11350894304</desc>
-  </wpt>
-  <wpt lat="46.3589" lon="17.6617">
-    <ele>149</ele>
-    <name>Avia</name>
-    <desc>addr:city=Kaposfő; addr:conscriptionnumber=643/1;
-    addr:postcode=7523; amenity=fuel; brand=Avia;
-    compressed_air=yes; contact:email=avia@avia.hu;
-    contact:facebook=https://www.facebook.com/AVIAHungary;
-    contact:phone=+36 30 866 5518,+36 30 756 6687;
-    contact:website=https://www.avia.hu/toltoallomas/?id=20;
-    contact:youtube=https://www.youtube.com/channel/UCjvjkjf2RgmKBuTnKSXk-Rg;
-    fixme=GLS csomagpont, össze kell vonni ezt a pontot a
-    hozzátartozó üzlettel; food=yes; fuel:diesel=yes; fuel:e85=no;
-    fuel:lpg=no; fuel:octane_95=yes; fuel:octane_98=no; name=Avia;
-    operator=AVIA Hungária Kft.; payment:cash=yes;
-    payment:contactless=yes; payment:maestro=yes;
-    payment:mastercard=yes; payment:mastercard_contactless=yes;
-    payment:mastercard_electronic=yes; payment:visa=yes;
-    payment:visa_electron=yes; post_office=post_partner;
-    post_office:brand=GLS; post_office:brand:wikidata=Q366182;
-    post_office:parcel_from=yes; post_office:parcel_to=yes;
-    post_office:ref=7523-AVIAKAPO01; ref=20; rent:lpg_bottles=yes;
-    restaurant=no; source=import,website; source:date=2025-11-05;
-    truck=yes; id=node/11350894465</desc>
-    <link href="https://www.avia.hu/toltoallomas/?id=20"></link>
   </wpt>
   <wpt lat="46.3881" lon="17.8265">
     <ele>133</ele>
@@ -13774,8 +13747,8 @@ version="1.1" creator="togpx">
     <desc>amenity=fuel; name=Vadkerti úti benzinkút;
     id=node/12100138485</desc>
   </wpt>
-  <wpt lat="47.6772489" lon="19.6597683">
-    <ele>118</ele>
+  <wpt lat="47.6769127" lon="19.6602646">
+    <ele>116</ele>
     <name>Automata benzinkút</name>
     <desc>amenity=fuel; name=Automata benzinkút; self_service=yes;
     id=node/12113148758</desc>
@@ -14100,6 +14073,11 @@ version="1.1" creator="togpx">
     <desc>addr:city=Siófok; addr:street=Marosi út; amenity=fuel;
     name=Tab-Ol Kft.; id=node/14003018442</desc>
   </wpt>
+  <wpt lat="47.4899788" lon="19.9409981">
+    <ele>88</ele>
+    <name>node/14122344836</name>
+    <desc>amenity=fuel; id=node/14122344836</desc>
+  </wpt>
   <wpt lat="46.2726258" lon="20.08092333962081">
     <ele>77</ele>
     <name>EDO</name>
@@ -14220,7 +14198,7 @@ version="1.1" creator="togpx">
     truck=no; id=way/41810757</desc>
     <link href="https://www.mol.hu"></link>
   </wpt>
-  <wpt lat="47.55011655" lon="19.138495805997785">
+  <wpt lat="47.55011245" lon="19.13848440599779">
     <ele>118</ele>
     <name>OMV</name>
     <desc>addr:city=Budapest; addr:housenumber=131;
@@ -14275,8 +14253,9 @@ version="1.1" creator="togpx">
     <name>Shell</name>
     <desc>amenity=fuel; brand=Shell; brand:wikidata=Q110716465;
     brand:wikipedia=en:Royal Dutch Shell; building=retail;
-    name=Shell; opening_hours=24/7; operator=Shell;
-    website=https://www.shell.hu/; id=way/93303505</desc>
+    check_date=2026-08-02; name=Shell; opening_hours=24/7;
+    operator=Shell; website=https://www.shell.hu/;
+    id=way/93303505</desc>
     <link href="https://www.shell.hu/"></link>
   </wpt>
   <wpt lat="46.241183" lon="20.121750300000002">
@@ -15084,7 +15063,7 @@ version="1.1" creator="togpx">
     id=way/144699815</desc>
     <link href="https://www.orlen.hu/"></link>
   </wpt>
-  <wpt lat="47.5216442" lon="19.062418226319394">
+  <wpt lat="47.52162559999999" lon="19.062416226319392">
     <ele>109</ele>
     <name>MOL</name>
     <desc>addr:city=Budapest; addr:housenumber=19;
@@ -15097,9 +15076,9 @@ version="1.1" creator="togpx">
     contact:website=https://www.mol.hu;
     contact:youtube=https://www.youtube.com/user/molgrouptv;
     food=no; fuel:GTL_diesel=yes; fuel:adblue=no; fuel:diesel=yes;
-    fuel:lpg=no; fuel:octane_100=yes; fuel:octane_95=yes; name=MOL;
-    operator=MOL Nyrt.; operator:addr=1117 Budapest, Dombóvári út
-    28.; payment:cash=yes; payment:contactless=yes;
+    fuel:lpg=no; fuel:octane_100=yes; fuel:octane_95=yes; layer=1;
+    name=MOL; operator=MOL Nyrt.; operator:addr=1117 Budapest,
+    Dombóvári út 28.; payment:cash=yes; payment:contactless=yes;
     payment:maestro=yes; payment:mastercard=yes;
     payment:mastercard_contactless=yes;
     payment:mastercard_electronic=yes; payment:visa=yes;
@@ -15733,6 +15712,19 @@ version="1.1" creator="togpx">
     ref:HU:vatin=10542925-2-44; ref:vatin=HU10542925;
     source=website; source:date=2020-10-03; id=way/207753265</desc>
     <link href="https://www.omv.hu/"></link>
+  </wpt>
+  <wpt lat="46.85676245" lon="16.7895628">
+    <ele>152</ele>
+    <name>Molnár-Tank</name>
+    <desc>addr:city=Zalaegerszeg; addr:housenumber=38;
+    addr:postcode=8900; addr:street=Teskándi út; amenity=fuel;
+    brand=Independent; building=yes; fuel:biodiesel=no;
+    fuel:diesel=yes; fuel:e85=yes; fuel:octane_95=yes;
+    name=Molnár-Tank; opening_hours=Mo-Su 06:00-22:00;
+    payment:coins=yes; payment:credit_cards=no;
+    payment:cryptocurrencies=no; payment:debit_cards=no;
+    payment:electronic_purses=no; payment:notes=yes;
+    url=http://turistautak.hu/poi.php?id; id=way/208755843</desc>
   </wpt>
   <wpt lat="46.8547032" lon="16.806261615887422">
     <ele>154</ele>
@@ -16663,7 +16655,7 @@ version="1.1" creator="togpx">
     id=way/235434820</desc>
     <link href="https://www.shell.hu/"></link>
   </wpt>
-  <wpt lat="46.90515465" lon="19.692702144021474">
+  <wpt lat="46.90514095" lon="19.69267934402147">
     <ele>119</ele>
     <name>MOL</name>
     <desc>addr:city=Kecskemét; addr:housenumber=20;
@@ -16676,11 +16668,12 @@ version="1.1" creator="togpx">
     contact:phone=+36 70 373 7971;
     contact:website=https://www.mol.hu;
     contact:youtube=https://www.youtube.com/user/molgrouptv;
-    food=no; fuel:GTL_diesel=yes; fuel:adblue=no; fuel:diesel=yes;
-    fuel:lpg=no; fuel:octane_100=yes; fuel:octane_95=yes; name=MOL;
-    opening_hours=Mo-Fr 07:00-19:00, Su 07:00-16:00; operator=MOL
-    Nyrt.; operator:addr=1117 Budapest, Dombóvári út 28.;
-    payment:cash=yes; payment:contactless=yes; payment:maestro=yes;
+    fixme=shape; food=no; fuel:GTL_diesel=yes; fuel:adblue=no;
+    fuel:diesel=yes; fuel:lpg=no; fuel:octane_100=yes;
+    fuel:octane_95=yes; name=MOL; opening_hours=Mo-Fr 07:00-19:00,
+    Su 07:00-16:00; operator=MOL Nyrt.; operator:addr=1117
+    Budapest, Dombóvári út 28.; payment:cash=yes;
+    payment:contactless=yes; payment:maestro=yes;
     payment:mastercard=yes; payment:mastercard_contactless=yes;
     payment:mastercard_electronic=yes; payment:visa=yes;
     payment:visa_electron=yes; ref:HU:company=01-10-041683;
@@ -17089,8 +17082,8 @@ version="1.1" creator="togpx">
     <name>OMV</name>
     <desc>addr:city=Makó; addr:postcode=6900; air_conditioning=yes;
     amenity=fuel; brand=OMV; brand:wikidata=Q168238;
-    brand:wikipedia=en:OMV; compressed_air=yes;
-    contact:email=info.hungary@omv.com;
+    brand:wikipedia=en:OMV; check_date=2026-08-22;
+    compressed_air=yes; contact:email=info.hungary@omv.com;
     contact:facebook=https://www.facebook.com/omvmagyarorszag;
     contact:fax=+36 1 381 9899;
     contact:instagram=https://www.instagram.com/omv/;
@@ -20775,7 +20768,9 @@ version="1.1" creator="togpx">
   <wpt lat="48.06433235" lon="19.782747796283395">
     <ele>227</ele>
     <name>MOL</name>
-    <desc>air_conditioning=yes; amenity=fuel; brand=MOL;
+    <desc>addr:city=Salgótarján; addr:housenumber=27;
+    addr:postcode=3104; addr:street=Budapesti út;
+    air_conditioning=yes; amenity=fuel; brand=MOL;
     brand:wikidata=Q549181; brand:wikipedia=hu:MOL Magyar Olaj- és
     Gázipari Nyrt.; building=yes; compressed_air=yes;
     contact:facebook=https://www.facebook.com/mol.magyarorszag/;
@@ -20979,7 +20974,7 @@ version="1.1" creator="togpx">
     post_office:parcel_from=yes; post_office:parcel_to=yes;
     post_office:ref=4761-GROVIKFT; id=way/426675375</desc>
   </wpt>
-  <wpt lat="47.48538515" lon="19.2233587">
+  <wpt lat="47.4854041" lon="19.223377058251316">
     <ele>130</ele>
     <name>Orlen</name>
     <desc>addr:city=Budapest; addr:housenumber=2;
@@ -21252,7 +21247,7 @@ version="1.1" creator="togpx">
     addr:street=Agostyáni út; amenity=fuel; name=TOP Kút;
     id=way/441838004</desc>
   </wpt>
-  <wpt lat="46.9121521" lon="19.719318541772722">
+  <wpt lat="46.9121814" lon="19.719342041772723">
     <ele>111</ele>
     <name>MOL</name>
     <desc>air_conditioning=yes; amenity=fuel; brand=MOL;
@@ -22152,7 +22147,7 @@ version="1.1" creator="togpx">
     source=website; source:date=2020-10-03; id=way/504613464</desc>
     <link href="https://www.omv.hu/"></link>
   </wpt>
-  <wpt lat="47.592210699999995" lon="19.050620762550317">
+  <wpt lat="47.5921529" lon="19.050672525000003">
     <ele>104</ele>
     <name>Shell</name>
     <desc>amenity=fuel; brand=Shell; brand:wikidata=Q110716465;
@@ -22802,9 +22797,9 @@ version="1.1" creator="togpx">
     <desc>addr:city=Balassagyarmat; addr:housenumber=129;
     addr:postcode=2660; addr:street=Rákóczi fejedelem útja;
     amenity=fuel; brand=OMV; brand:wikidata=Q168238;
-    brand:wikipedia=hu:OMV; building=yes; name=OMV;
-    opening_hours=24/7; operator=TREND OIL Kft.; phone=+36 35 500
-    070; self_service=no; id=way/547707451</desc>
+    brand:wikipedia=hu:OMV; building=yes; compressed_air=yes;
+    name=OMV; opening_hours=24/7; operator=TREND OIL Kft.;
+    phone=+36 35 500 070; self_service=no; id=way/547707451</desc>
   </wpt>
   <wpt lat="48.074568549999995" lon="19.284185862708217">
     <ele>140</ele>
@@ -24266,7 +24261,7 @@ version="1.1" creator="togpx">
     id=way/633982287</desc>
     <link href="https://www.mol.hu"></link>
   </wpt>
-  <wpt lat="47.981019450000005" lon="21.781529550000002">
+  <wpt lat="47.98105185" lon="21.78152494730668">
     <ele>108</ele>
     <name>Oktán</name>
     <desc>amenity=fuel; building=commercial; name=Oktán;
@@ -26994,7 +26989,7 @@ version="1.1" creator="togpx">
     opening_hours=Mo-Su 06:00-22:00; operator=mpetrol;
     id=way/1255473541</desc>
   </wpt>
-  <wpt lat="47.464372350000005" lon="20.589251449999992">
+  <wpt lat="47.464324250000004" lon="20.58924744999999">
     <ele>86</ele>
     <name>MOL</name>
     <desc>addr:city=Abádszalók; addr:postcode=5241; amenity=fuel;
@@ -27840,10 +27835,12 @@ version="1.1" creator="togpx">
     <name>Shell</name>
     <desc>addr:city=Hatvan; addr:housenumber=1; addr:postcode=3000;
     addr:street=Bibó István út; amenity=fuel; brand=Shell;
-    brand:wikidata=Q110716465; building=yes; fuel:diesel=yes;
-    fuel:e10=yes; fuel:octane_100=yes; fuel:octane_95=yes; layer=1;
-    name=Shell; opening_hours=Mo-Su 06:00-22:00; operator=Shell;
-    self_service=yes;
+    brand:wikidata=Q110716465; building=yes; check_date=2026-08-01;
+    compressed_air=yes; fuel:diesel=yes; fuel:e10=yes;
+    fuel:octane_100=yes; fuel:octane_95=yes; layer=1; name=Shell;
+    opening_hours=Mo-Su 06:00-22:00; operator=Shell;
+    payment:cash=yes; payment:credit_cards=yes;
+    payment:debit_cards=yes; self_service=yes;
     website=https://find.shell.com/hu/fuel/11368706-hatvan-ii-588/hu_HU;
     id=way/1541236112</desc>
     <link href="https://find.shell.com/hu/fuel/11368706-hatvan-ii-588/hu_HU">
@@ -27933,17 +27930,17 @@ version="1.1" creator="togpx">
   <trk>
     <name>OMV</name>
     <trkseg>
-      <trkpt lat="47.5501731" lon="19.1387188"></trkpt>
-      <trkpt lat="47.5502344" lon="19.1386136"></trkpt>
-      <trkpt lat="47.5501559" lon="19.1385133"></trkpt>
-      <trkpt lat="47.5501968" lon="19.1384429"></trkpt>
-      <trkpt lat="47.5502245" lon="19.1384783"></trkpt>
-      <trkpt lat="47.5503012" lon="19.1383464"></trkpt>
-      <trkpt lat="47.5501949" lon="19.1382105"></trkpt>
-      <trkpt lat="47.5500772" lon="19.1384127"></trkpt>
-      <trkpt lat="47.5500303" lon="19.1383527"></trkpt>
-      <trkpt lat="47.549969" lon="19.1384579"></trkpt>
-      <trkpt lat="47.5501731" lon="19.1387188"></trkpt>
+      <trkpt lat="47.550169" lon="19.1387074"></trkpt>
+      <trkpt lat="47.5502303" lon="19.1386022"></trkpt>
+      <trkpt lat="47.5501518" lon="19.1385019"></trkpt>
+      <trkpt lat="47.5501927" lon="19.1384315"></trkpt>
+      <trkpt lat="47.5502204" lon="19.1384669"></trkpt>
+      <trkpt lat="47.5502971" lon="19.138335"></trkpt>
+      <trkpt lat="47.5501908" lon="19.1381991"></trkpt>
+      <trkpt lat="47.5500731" lon="19.1384013"></trkpt>
+      <trkpt lat="47.5500262" lon="19.1383413"></trkpt>
+      <trkpt lat="47.5499649" lon="19.1384465"></trkpt>
+      <trkpt lat="47.550169" lon="19.1387074"></trkpt>
     </trkseg>
   </trk>
   <trk>
@@ -28523,16 +28520,15 @@ version="1.1" creator="togpx">
   <trk>
     <name>MOL</name>
     <trkseg>
-      <trkpt lat="47.5215537" lon="19.0624449"></trkpt>
-      <trkpt lat="47.5215797" lon="19.0624536"></trkpt>
-      <trkpt lat="47.5216012" lon="19.0624756"></trkpt>
-      <trkpt lat="47.5216293" lon="19.0625417"></trkpt>
-      <trkpt lat="47.5216591" lon="19.0625711"></trkpt>
-      <trkpt lat="47.5216851" lon="19.0625819"></trkpt>
-      <trkpt lat="47.521736" lon="19.062319"></trkpt>
-      <trkpt lat="47.5215901" lon="19.0622571"></trkpt>
-      <trkpt lat="47.5215738" lon="19.0623412"></trkpt>
-      <trkpt lat="47.5215537" lon="19.0624449"></trkpt>
+      <trkpt lat="47.5215351" lon="19.0624429"></trkpt>
+      <trkpt lat="47.5215611" lon="19.0624516"></trkpt>
+      <trkpt lat="47.5215826" lon="19.0624736"></trkpt>
+      <trkpt lat="47.5216107" lon="19.0625397"></trkpt>
+      <trkpt lat="47.5216405" lon="19.0625691"></trkpt>
+      <trkpt lat="47.5216665" lon="19.0625799"></trkpt>
+      <trkpt lat="47.5217174" lon="19.062317"></trkpt>
+      <trkpt lat="47.5215715" lon="19.0622551"></trkpt>
+      <trkpt lat="47.5215351" lon="19.0624429"></trkpt>
     </trkseg>
   </trk>
   <trk>
@@ -28943,6 +28939,16 @@ version="1.1" creator="togpx">
       <trkpt lat="46.8348754" lon="16.8305815"></trkpt>
       <trkpt lat="46.8347767" lon="16.8307517"></trkpt>
       <trkpt lat="46.8349907" lon="16.8310169"></trkpt>
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Molnár-Tank</name>
+    <trkseg>
+      <trkpt lat="46.8567214" lon="16.7897282"></trkpt>
+      <trkpt lat="46.8568355" lon="16.7897026"></trkpt>
+      <trkpt lat="46.8568035" lon="16.7893974"></trkpt>
+      <trkpt lat="46.8566894" lon="16.789423"></trkpt>
+      <trkpt lat="46.8567214" lon="16.7897282"></trkpt>
     </trkseg>
   </trk>
   <trk>
@@ -29663,11 +29669,11 @@ version="1.1" creator="togpx">
   <trk>
     <name>MOL</name>
     <trkseg>
-      <trkpt lat="46.9051884" lon="19.6925611"></trkpt>
-      <trkpt lat="46.9050732" lon="19.6927921"></trkpt>
-      <trkpt lat="46.9051209" lon="19.6928431"></trkpt>
-      <trkpt lat="46.9052363" lon="19.692612"></trkpt>
-      <trkpt lat="46.9051884" lon="19.6925611"></trkpt>
+      <trkpt lat="46.9051747" lon="19.6925383"></trkpt>
+      <trkpt lat="46.9050595" lon="19.6927693"></trkpt>
+      <trkpt lat="46.9051072" lon="19.6928203"></trkpt>
+      <trkpt lat="46.9052226" lon="19.6925892"></trkpt>
+      <trkpt lat="46.9051747" lon="19.6925383"></trkpt>
     </trkseg>
   </trk>
   <trk>
@@ -30129,7 +30135,6 @@ version="1.1" creator="togpx">
     <name>MOL</name>
     <trkseg>
       <trkpt lat="47.332744" lon="19.0013833"></trkpt>
-      <trkpt lat="47.3327034" lon="19.0011899"></trkpt>
       <trkpt lat="47.3327004" lon="19.0011757"></trkpt>
       <trkpt lat="47.3326993" lon="19.0011763"></trkpt>
       <trkpt lat="47.3326416" lon="19.001205"></trkpt>
@@ -32778,11 +32783,19 @@ version="1.1" creator="togpx">
   <trk>
     <name>Orlen</name>
     <trkseg>
-      <trkpt lat="47.4852807" lon="19.2234162"></trkpt>
-      <trkpt lat="47.4854646" lon="19.2234744"></trkpt>
-      <trkpt lat="47.4854896" lon="19.2233012"></trkpt>
-      <trkpt lat="47.4853057" lon="19.223243"></trkpt>
-      <trkpt lat="47.4852807" lon="19.2234162"></trkpt>
+      <trkpt lat="47.485306" lon="19.2234247"></trkpt>
+      <trkpt lat="47.4853235" lon="19.2234299"></trkpt>
+      <trkpt lat="47.485321" lon="19.2234487"></trkpt>
+      <trkpt lat="47.4853568" lon="19.2234593"></trkpt>
+      <trkpt lat="47.4853547" lon="19.2234745"></trkpt>
+      <trkpt lat="47.4854031" lon="19.2234888"></trkpt>
+      <trkpt lat="47.4854051" lon="19.2234736"></trkpt>
+      <trkpt lat="47.4854416" lon="19.2234844"></trkpt>
+      <trkpt lat="47.4854441" lon="19.2234656"></trkpt>
+      <trkpt lat="47.4854786" lon="19.2234758"></trkpt>
+      <trkpt lat="47.4855022" lon="19.223302"></trkpt>
+      <trkpt lat="47.4853295" lon="19.2232508"></trkpt>
+      <trkpt lat="47.485306" lon="19.2234247"></trkpt>
     </trkseg>
   </trk>
   <trk>
@@ -33034,11 +33047,11 @@ version="1.1" creator="togpx">
   <trk>
     <name>MOL</name>
     <trkseg>
-      <trkpt lat="46.9120931" lon="19.7191889"></trkpt>
-      <trkpt lat="46.9120542" lon="19.7193795"></trkpt>
-      <trkpt lat="46.9122111" lon="19.7194482"></trkpt>
-      <trkpt lat="46.9122501" lon="19.7192576"></trkpt>
-      <trkpt lat="46.9120931" lon="19.7191889"></trkpt>
+      <trkpt lat="46.9121224" lon="19.7192124"></trkpt>
+      <trkpt lat="46.9120835" lon="19.719403"></trkpt>
+      <trkpt lat="46.9122404" lon="19.7194717"></trkpt>
+      <trkpt lat="46.9122794" lon="19.7192811"></trkpt>
+      <trkpt lat="46.9121224" lon="19.7192124"></trkpt>
     </trkseg>
   </trk>
   <trk>
@@ -33634,12 +33647,11 @@ version="1.1" creator="togpx">
   <trk>
     <name>Shell</name>
     <trkseg>
-      <trkpt lat="47.5922924" lon="19.0505616"></trkpt>
-      <trkpt lat="47.592209" lon="19.0504857"></trkpt>
-      <trkpt lat="47.5921293" lon="19.0506814"></trkpt>
-      <trkpt lat="47.5922124" lon="19.0507558"></trkpt>
-      <trkpt lat="47.5922634" lon="19.0506386"></trkpt>
-      <trkpt lat="47.5922924" lon="19.0505616"></trkpt>
+      <trkpt lat="47.5922644" lon="19.0505899"></trkpt>
+      <trkpt lat="47.5921901" lon="19.0505217"></trkpt>
+      <trkpt lat="47.5921157" lon="19.0507001"></trkpt>
+      <trkpt lat="47.5921901" lon="19.0507682"></trkpt>
+      <trkpt lat="47.5922644" lon="19.0505899"></trkpt>
     </trkseg>
   </trk>
   <trk>
@@ -35279,11 +35291,14 @@ version="1.1" creator="togpx">
   <trk>
     <name>Oktán</name>
     <trkseg>
-      <trkpt lat="47.9810748" lon="21.781479"></trkpt>
-      <trkpt lat="47.9809726" lon="21.7814624"></trkpt>
-      <trkpt lat="47.9809641" lon="21.7815801"></trkpt>
-      <trkpt lat="47.9810663" lon="21.7815967"></trkpt>
-      <trkpt lat="47.9810748" lon="21.781479"></trkpt>
+      <trkpt lat="47.9810966" lon="21.7814603"></trkpt>
+      <trkpt lat="47.9810111" lon="21.7814507"></trkpt>
+      <trkpt lat="47.9809941" lon="21.7814488"></trkpt>
+      <trkpt lat="47.9809871" lon="21.7815873"></trkpt>
+      <trkpt lat="47.9811313" lon="21.7816036"></trkpt>
+      <trkpt lat="47.9811342" lon="21.7815456"></trkpt>
+      <trkpt lat="47.9810926" lon="21.7815409"></trkpt>
+      <trkpt lat="47.9810966" lon="21.7814603"></trkpt>
     </trkseg>
   </trk>
   <trk>
@@ -37726,11 +37741,11 @@ version="1.1" creator="togpx">
   <trk>
     <name>MOL</name>
     <trkseg>
-      <trkpt lat="47.4644347" lon="20.5891981"></trkpt>
-      <trkpt lat="47.464373" lon="20.5891449"></trkpt>
-      <trkpt lat="47.46431" lon="20.5893048"></trkpt>
-      <trkpt lat="47.4643717" lon="20.589358"></trkpt>
-      <trkpt lat="47.4644347" lon="20.5891981"></trkpt>
+      <trkpt lat="47.4643866" lon="20.5891941"></trkpt>
+      <trkpt lat="47.4643249" lon="20.5891409"></trkpt>
+      <trkpt lat="47.4642619" lon="20.5893008"></trkpt>
+      <trkpt lat="47.4643236" lon="20.589354"></trkpt>
+      <trkpt lat="47.4643866" lon="20.5891941"></trkpt>
     </trkseg>
   </trk>
   <trk>
