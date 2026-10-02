@@ -5,8 +5,8 @@ xsi:schemaLocation="http://www.topografix.com/GPX/1/1 http://www.topografix.com/
 version="1.1" creator="togpx">
   <metadata>
     <desc>licenses - "osm3s": { "timestamp_osm_base":
-    "2026-09-01T11:09:27Z", "timestamp_areas_base":
-    "2026-09-01T01:22:02Z", "copyright": "The data included in this
+    "2026-10-01T10:18:30Z", "timestamp_areas_base":
+    "2026-09-30T19:06:41Z", "copyright": "The data included in this
     document is from www.openstreetmap.org. The data is made
     available under ODbL." } // SRTM: { Elevation data missing in
     OSM was added by the NASA Shuttle Radar Topography Mission as
@@ -27,7 +27,8 @@ version="1.1" creator="togpx">
   <wpt lat="42.5466649" lon="1.7306629">
     <ele>2160.0</ele>
     <name>Gasopas</name>
-    <desc>amenity=fuel; brand=Gasopas; operator=Gasopas;
+    <desc>amenity=fuel; brand=Gasopas; compressed_air=yes;
+    opening_hours=Mo-Su 07:00-19:00; operator=Gasopas;
     id=node/292503717</desc>
   </wpt>
   <wpt lat="42.5220951" lon="1.5595241">
@@ -149,7 +150,8 @@ version="1.1" creator="togpx">
     <desc>addr:street=Carretera de la Margineda; amenity=fuel;
     brand=Repsol; brand:wikidata=Q174747;
     brand:wikipedia=es:Repsol; name=Repsol; name:ca=Repsol;
-    opening_hours=24/7; id=node/4427697891</desc>
+    opening_hours=24/7; ref:AD:preus-carburants=72;
+    id=node/4427697891</desc>
   </wpt>
   <wpt lat="42.5335165" lon="1.58582">
     <ele>1305.0</ele>
@@ -164,7 +166,7 @@ version="1.1" creator="togpx">
     Coloma; amenity=fuel; brand=Total; brand:wikidata=Q154037;
     brand:wikipedia=fr:Total (entreprise); compressed_air=yes;
     name=Total; name:ca=Total; opening_hours=Mo-Su 07:00-23:00+;
-    id=node/4677742610</desc>
+    ref:AD:preus-carburants=24; id=node/4677742610</desc>
   </wpt>
   <wpt lat="42.4979723" lon="1.5038249">
     <ele>997.0</ele>
@@ -176,9 +178,10 @@ version="1.1" creator="togpx">
   </wpt>
   <wpt lat="42.4972566" lon="1.5020632">
     <ele>995.0</ele>
-    <name>Elan</name>
+    <name>node/4744532621</name>
     <desc>addr:street=Avinguda de Santa Coloma; amenity=fuel;
-    name=Elan; id=node/4744532621; ; id=way/1056572738</desc>
+    brand=Shell; ref:AD:preus-carburants=9; id=node/4744532621; ;
+    id=way/1056572738</desc>
   </wpt>
   <wpt lat="42.4588333" lon="1.4880615">
     <ele>894.0</ele>
@@ -202,7 +205,8 @@ version="1.1" creator="togpx">
     <ele>985.0</ele>
     <name>L'Obac de Santa Coloma</name>
     <desc>amenity=fuel; brand=CEPSA; name=L'Obac de Santa Coloma;
-    operator=CEPSA; id=node/5706417299; ; id=way/1298762482</desc>
+    operator=CEPSA; id=node/5706417299; ;
+    ref:AD:preus-carburants=30; id=way/1298762482</desc>
   </wpt>
   <wpt lat="42.5081169" lon="1.5397268">
     <ele>1058.0</ele>
@@ -265,11 +269,11 @@ version="1.1" creator="togpx">
   </wpt>
   <wpt lat="42.5067516" lon="1.5246608894928704">
     <ele>1030.0</ele>
-    <name>Cepsa</name>
+    <name>way/305046558</name>
     <desc>addr:street=Carrer Prat de la Creu; amenity=fuel;
-    building=roof; building:levels=1; fuel:diesel=yes;
-    fuel:octane_95=yes; fuel:octane_98=yes; layer=-1; name=Cepsa;
-    id=way/305046558</desc>
+    brand=Cepsa; building=roof; building:levels=1; fuel:diesel=yes;
+    fuel:octane_95=yes; fuel:octane_98=yes; layer=-1;
+    ref:AD:preus-carburants=33; id=way/305046558</desc>
   </wpt>
   <wpt lat="42.504674" lon="1.5243211875456506">
     <ele>1010.0</ele>
@@ -277,7 +281,8 @@ version="1.1" creator="togpx">
     <desc>addr:city=Andorra la Vella; addr:postcode=AD500;
     addr:street=Avinguda de Tarragona; amenity=fuel; brand=CEPSA;
     building=commercial; mapillary=254001140425563; name=Cepsa;
-    survey:date=2023-01-05; id=way/320010747</desc>
+    ref:AD:preus-carburants=37; survey:date=2023-01-05;
+    id=way/320010747</desc>
   </wpt>
   <wpt lat="42.559109" lon="1.58947245">
     <ele>1471.0</ele>
@@ -321,7 +326,7 @@ version="1.1" creator="togpx">
     <ele>975.0</ele>
     <name>way/967456989</name>
     <desc>amenity=fuel; brand=Repsol; building=roof; layer=1;
-    id=way/967456989</desc>
+    ref:AD:preus-carburants=4; id=way/967456989</desc>
   </wpt>
   <wpt lat="42.549536700000004" lon="1.5241794905916222">
     <ele>1243.0</ele>
@@ -337,32 +342,34 @@ version="1.1" creator="togpx">
   </wpt>
   <wpt lat="42.505016999999995" lon="1.515211198899116">
     <ele>1048.0</ele>
-    <name>Andorracing</name>
-    <desc>amenity=fuel; name=Andorracing; id=way/1056147641</desc>
+    <name>way/1056147641</name>
+    <desc>amenity=fuel; brand=AndoRRacing;
+    ref:AD:preus-carburants=71; id=way/1056147641</desc>
   </wpt>
   <wpt lat="42.496894" lon="1.5013162266430549">
     <ele>994.0</ele>
     <name>Total</name>
     <desc>amenity=fuel; brand=Total; brand:wikidata=Q154037;
-    name=Total; name:ca=Total; id=way/1056572724</desc>
+    name=Total; name:ca=Total; ref:AD:preus-carburants=18;
+    id=way/1056572724</desc>
   </wpt>
   <wpt lat="42.476811999999995" lon="1.4907959004221207">
     <ele>932.0</ele>
     <name>way/1175181585</name>
     <desc>amenity=fuel; brand=Total; building=roof;
-    id=way/1175181585</desc>
+    ref:AD:preus-carburants=41; id=way/1175181585</desc>
   </wpt>
   <wpt lat="42.4989916" lon="1.505566850000003">
     <ele>989.0</ele>
     <name>way/1175440104</name>
     <desc>amenity=fuel; brand=BP; building=roof;
-    id=way/1175440104</desc>
+    ref:AD:preus-carburants=50; id=way/1175440104</desc>
   </wpt>
   <wpt lat="42.496207150000004" lon="1.4999359136088815">
     <ele>984.0</ele>
     <name>way/1175440107</name>
     <desc>amenity=fuel; brand=Elf; building=roof;
-    id=way/1175440107</desc>
+    ref:AD:preus-carburants=28; id=way/1175440107</desc>
   </wpt>
   <wpt lat="42.559447000000006" lon="1.6440931903628027">
     <ele>2187.0</ele>

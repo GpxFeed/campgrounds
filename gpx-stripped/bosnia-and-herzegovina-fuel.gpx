@@ -5,8 +5,8 @@ xsi:schemaLocation="http://www.topografix.com/GPX/1/1 http://www.topografix.com/
 version="1.1" creator="togpx">
   <metadata>
     <desc>licenses - "osm3s": { "timestamp_osm_base":
-    "2026-09-01T11:15:35Z", "timestamp_areas_base":
-    "2026-09-01T01:22:02Z", "copyright": "The data included in this
+    "2026-10-01T10:23:36Z", "timestamp_areas_base":
+    "2026-09-30T19:06:41Z", "copyright": "The data included in this
     document is from www.openstreetmap.org. The data is made
     available under ODbL." } // SRTM: { Elevation data missing in
     OSM was added by the NASA Shuttle Radar Topography Mission as
@@ -270,7 +270,7 @@ version="1.1" creator="togpx">
   <wpt lat="44.7938955" lon="17.2071037">
     <ele>153.0</ele>
     <name>Krajinapetrol</name>
-    <desc>addr:city=Banja Luka; addr:housenumber=bb;
+    <desc>addr:city=Banja Luka; addr:housenumber=14;
     addr:postcode=78000; addr:street=Knjaza Miloša; amenity=fuel;
     brand=Krajinapetrol; compressed_air=yes; name=Krajinapetrol;
     opening_hours=PH,Mo-Su 06:00-24:00; self_service=no;
@@ -354,10 +354,10 @@ version="1.1" creator="togpx">
   </wpt>
   <wpt lat="44.966088" lon="18.2929301">
     <ele>102.0</ele>
-    <name>Bezinska Pumpa Neskovic</name>
-    <desc>amenity=fuel; brand=Neskovic; fuel:diesel=yes;
-    fuel:octane_95=yes; fuel:octane_98=yes; name=Bezinska Pumpa
-    Neskovic; id=node/1446008158</desc>
+    <name>Nešković</name>
+    <desc>amenity=fuel; brand=Nešković; fuel:diesel=yes;
+    fuel:octane_95=yes; fuel:octane_98=yes; name=Nešković;
+    id=node/1446008158</desc>
   </wpt>
   <wpt lat="44.9587052" lon="18.295524">
     <ele>104.0</ele>
@@ -1594,7 +1594,7 @@ version="1.1" creator="togpx">
     <ele>167.0</ele>
     <name>Nešković</name>
     <desc>addr:city=Banja Luka; addr:postcode=78000; amenity=fuel;
-    name=Nešković; id=node/2772851548</desc>
+    changing_table=no; name=Nešković; id=node/2772851548</desc>
   </wpt>
   <wpt lat="44.8587916" lon="18.8125027">
     <ele>98.0</ele>
@@ -1867,11 +1867,11 @@ version="1.1" creator="togpx">
     addr:street=Branilaca grada; amenity=fuel; name=RADIUS;
     operator=RADIUS; id=node/3783964019</desc>
   </wpt>
-  <wpt lat="44.680728" lon="18.3237285">
+  <wpt lat="44.6806761" lon="18.3235289">
     <ele>162.0</ele>
-    <name>Džananović</name>
+    <name>Belamionix</name>
     <desc>addr:city=Gračanica; addr:street=Šakovići; amenity=fuel;
-    name=Džananović; operator=Džananović; id=node/3783964640</desc>
+    name=Belamionix; id=node/3783964640</desc>
   </wpt>
   <wpt lat="44.6903722" lon="18.300966">
     <ele>166.0</ele>
@@ -2112,7 +2112,8 @@ version="1.1" creator="togpx">
   <wpt lat="44.853999" lon="18.0606912">
     <ele>128.0</ele>
     <name>Petrol</name>
-    <desc>amenity=fuel; name=Petrol; id=node/4435719240</desc>
+    <desc>amenity=fuel; brand=Petrol; brand:wikidata=Q174824;
+    name=Petrol; self_service=no; id=node/4435719240</desc>
   </wpt>
   <wpt lat="43.8508055" lon="18.5383051">
     <ele>797.0</ele>
@@ -2315,7 +2316,7 @@ version="1.1" creator="togpx">
     <ele>120.0</ele>
     <name>Slavuljica Petrol</name>
     <desc>amenity=fuel; name=Slavuljica Petrol; opening_hours=24/7;
-    id=node/4839796549</desc>
+    self_service=no; id=node/4839796549</desc>
   </wpt>
   <wpt lat="44.7585218" lon="19.1973335">
     <ele>90.0</ele>
@@ -2911,7 +2912,7 @@ version="1.1" creator="togpx">
     <ele>942.0</ele>
     <name>Ćurković</name>
     <desc>amenity=fuel; brand=Ćurković; name=Ćurković; shop=yes;
-    id=node/8093989863</desc>
+    wheelchair=yes; id=node/8093989863</desc>
   </wpt>
   <wpt lat="44.4473455" lon="18.6496879">
     <ele>215.0</ele>
@@ -3351,7 +3352,9 @@ version="1.1" creator="togpx">
   <wpt lat="44.7950826" lon="17.2065822">
     <ele>149.0</ele>
     <name>Nešković</name>
-    <desc>amenity=fuel; name=Nešković; id=node/11773210740</desc>
+    <desc>addr:city=Banja Luka; addr:housenumber=27;
+    addr:postcode=78000; addr:street=Knjaza Miloša; amenity=fuel;
+    name=Nešković; id=node/11773210740</desc>
   </wpt>
   <wpt lat="44.6046611" lon="17.8420266">
     <ele>206.0</ele>
@@ -3621,26 +3624,43 @@ version="1.1" creator="togpx">
     <desc>amenity=fuel; name=Benzinska pumpa Intergaj;
     id=node/14123669488</desc>
   </wpt>
-  <wpt lat="44.8500022" lon="17.23253635098534">
-    <ele>136.0</ele>
-    <name>Nis Petrol</name>
-    <desc>amenity=fuel; building=yes; name=Nis Petrol;
-    type=multipolygon; id=relation/21091831</desc>
+  <wpt lat="44.7176211" lon="18.2179835">
+    <ele>162.0</ele>
+    <name>Škrebo</name>
+    <desc>amenity=fuel; name=Škrebo; id=node/14220531961</desc>
+  </wpt>
+  <wpt lat="44.716502" lon="18.229238">
+    <ele>165.0</ele>
+    <name>Zedina</name>
+    <desc>amenity=fuel; name=Zedina; id=node/14220531962</desc>
+  </wpt>
+  <wpt lat="44.7032612" lon="18.2526955">
+    <ele>155.0</ele>
+    <name>Trgovir</name>
+    <desc>amenity=fuel; fuel:diesel=yes; fuel:lpg=yes;
+    fuel:octane_95=yes; fuel:octane_98=yes; name=Trgovir;
+    id=node/14220531969</desc>
+  </wpt>
+  <wpt lat="44.6989804" lon="18.2679837">
+    <ele>154.0</ele>
+    <name>Zeka</name>
+    <desc>amenity=fuel; fuel:adblue=yes; fuel:diesel=yes;
+    fuel:lpg=yes; fuel:octane_95=yes; name=Zeka;
+    id=node/14220531973</desc>
+  </wpt>
+  <wpt lat="44.6975761" lon="18.2721417">
+    <ele>156.0</ele>
+    <name>Radial</name>
+    <desc>amenity=fuel; fuel:adblue=yes; fuel:diesel=yes;
+    fuel:lpg=yes; fuel:octane_95=yes; fuel:octane_98=yes;
+    name=Radial; opening_hours=Mo-Su 06:00-22:00; self_service=no;
+    id=node/14220531974</desc>
   </wpt>
   <wpt lat="44.182148350000006" lon="16.367617889890933">
     <ele>869.0</ele>
     <name>Zabrišće B&amp;M</name>
     <desc>amenity=fuel; building=yes; name=Zabrišće B&amp;M;
     id=way/91215981</desc>
-  </wpt>
-  <wpt lat="44.69407085" lon="17.198621016021203">
-    <ele>183.0</ele>
-    <name>Jova Petrol</name>
-    <desc>addr:city=Banja Luka; addr:postcode=78000;
-    addr:street=Vojvode Uroša Drenovića; amenity=fuel; brand=Jova
-    Petrol; building=yes; compressed_air=yes; fuel:diesel=yes;
-    fuel:octane_95=yes; name=Jova Petrol; opening_hours=24/7;
-    operator=Jova Petrol; self_service=no; id=way/95208225</desc>
   </wpt>
   <wpt lat="44.760871699999996" lon="17.19959086622506">
     <ele>159.0</ele>
@@ -3683,8 +3703,9 @@ version="1.1" creator="togpx">
   <wpt lat="44.78609525" lon="17.16072240500877">
     <ele>193.0</ele>
     <name>GP</name>
-    <desc>amenity=fuel; building=yes; name=GP;
-    id=way/168446885</desc>
+    <desc>addr:city=Banja Luka; addr:housenumber=384a;
+    addr:postcode=78000; addr:street=Karađorđeva; amenity=fuel;
+    building=yes; name=GP; id=way/168446885</desc>
   </wpt>
   <wpt lat="43.7019441" lon="17.2107930640896">
     <ele>892.0</ele>
@@ -4072,8 +4093,10 @@ version="1.1" creator="togpx">
   <wpt lat="44.8702236" lon="17.275798167403533">
     <ele>145.0</ele>
     <name>Fortuna Oil</name>
-    <desc>amenity=fuel; building=yes; name=Fortuna Oil;
-    opening_hours=Mo-Sa 06:00-22:00; id=way/194977700</desc>
+    <desc>addr:city=Laktaši; addr:housenumber=225;
+    addr:postcode=78250; addr:street=Svetosavska; amenity=fuel;
+    building=yes; name=Fortuna Oil; opening_hours=Mo-Sa
+    06:00-22:00; id=way/194977700</desc>
   </wpt>
   <wpt lat="44.82009285" lon="15.881969123819715">
     <ele>221.0</ele>
@@ -5232,15 +5255,18 @@ version="1.1" creator="togpx">
   <wpt lat="44.9172242" lon="17.309864696886677">
     <ele>121.0</ele>
     <name>Nešković</name>
-    <desc>amenity=fuel; building=yes; name=Nešković;
-    id=way/481778319</desc>
+    <desc>addr:city=Laktaši; addr:housenumber=27;
+    addr:postcode=78250; addr:street=Ljevčanska; amenity=fuel;
+    building=yes; name=Nešković; id=way/481778319</desc>
   </wpt>
   <wpt lat="44.9180668" lon="17.311256097667087">
     <ele>119.0</ele>
     <name>Gligić</name>
-    <desc>amenity=fuel; building=yes; fuel:diesel=yes;
-    fuel:lpg=yes; fuel:octane_95=yes; fuel:octane_98=yes;
-    name=Gligić; source=on local knowledge; id=way/481783866</desc>
+    <desc>addr:city=Laktaši; addr:housenumber=46;
+    addr:postcode=78250; addr:street=Ljevčanska; amenity=fuel;
+    building=yes; fuel:diesel=yes; fuel:lpg=yes;
+    fuel:octane_95=yes; fuel:octane_98=yes; name=Gligić; source=on
+    local knowledge; id=way/481783866</desc>
   </wpt>
   <wpt lat="45.0538217" lon="18.47857764232963">
     <ele>82.0</ele>
@@ -5790,8 +5816,9 @@ version="1.1" creator="togpx">
   </wpt>
   <wpt lat="44.14840625" lon="17.38324865">
     <ele>553.0</ele>
-    <name>way/702153726</name>
-    <desc>amenity=fuel; id=way/702153726</desc>
+    <name>TiOil</name>
+    <desc>amenity=fuel; building=roof; layer=1; name=TiOil;
+    self_service=no; id=way/702153726</desc>
   </wpt>
   <wpt lat="44.9744872" lon="18.286521545698328">
     <ele>103.0</ele>
@@ -6035,9 +6062,9 @@ version="1.1" creator="togpx">
   <wpt lat="44.762383150000005" lon="17.174870953704886">
     <ele>198.0</ele>
     <name>Petrol</name>
-    <desc>addr:city=Banja Luka; addr:postcode=78000;
-    addr:street=Omladinska; amenity=fuel; brand=Petrol;
-    brand:wikidata=Q174824; building=yes;
+    <desc>addr:city=Banja Luka; addr:housenumber=92;
+    addr:postcode=78000; addr:street=Omladinska; amenity=fuel;
+    brand=Petrol; brand:wikidata=Q174824; building=yes;
     contact:facebook=petrol.ba; contact:instagram=petrol.ba;
     layer=1; name=Petrol; opening_hours=Mo-Su 06:00-23:00;
     phone=+387 51 431 330; website=https://www.petrol.ba/;
@@ -6064,6 +6091,12 @@ version="1.1" creator="togpx">
     <name>Nis Petrol</name>
     <desc>amenity=fuel; building=yes; name=Nis Petrol;
     id=way/884718914</desc>
+  </wpt>
+  <wpt lat="44.85000505" lon="17.232539710536365">
+    <ele>136.0</ele>
+    <name>Nis Petrol</name>
+    <desc>amenity=fuel; building=yes; name=Nis Petrol;
+    id=way/884718926</desc>
   </wpt>
   <wpt lat="43.80007035" lon="18.35081085700439">
     <ele>517.0</ele>
@@ -6323,7 +6356,7 @@ version="1.1" creator="togpx">
     <desc>amenity=fuel; brand=Petrol; brand:wikidata=Q174824;
     building=yes; layer=1; name=Petrol; id=way/1128443852</desc>
   </wpt>
-  <wpt lat="44.9797532" lon="16.71498007023077">
+  <wpt lat="44.979741250000004" lon="16.714964498810687">
     <ele>140.0</ele>
     <name>Prijedor</name>
     <desc>addr:city=Prijedor; addr:housenumber=7;
@@ -6606,5 +6639,30 @@ version="1.1" creator="togpx">
     <ele>277.0</ele>
     <name>Belamionix</name>
     <desc>amenity=fuel; name=Belamionix; id=way/1540118144</desc>
+  </wpt>
+  <wpt lat="44.6941395" lon="17.198617595612774">
+    <ele>183.0</ele>
+    <name>Jova Petrol</name>
+    <desc>amenity=fuel; name=Jova Petrol; self_service=yes;
+    id=way/1556740874</desc>
+  </wpt>
+  <wpt lat="44.72427385" lon="18.20182516052023">
+    <ele>169.0</ele>
+    <name>Nestro</name>
+    <desc>amenity=fuel; building=roof; name=Nestro;
+    id=way/1562500079</desc>
+  </wpt>
+  <wpt lat="44.6205359" lon="18.40662360743417">
+    <ele>193.0</ele>
+    <name>Nasko</name>
+    <desc>amenity=fuel; building=roof; fuel:diesel=yes;
+    fuel:lpg=yes; fuel:octane_95=yes; layer=1; name=Nasko;
+    self_service=no; id=way/1562707826</desc>
+  </wpt>
+  <wpt lat="44.3271998" lon="17.26310737566127">
+    <ele>351.0</ele>
+    <name>Bojanić</name>
+    <desc>amenity=fuel; building=roof; layer=1; name=Bojanić;
+    opening_hours=24/7; self_service=no; id=way/1563878092</desc>
   </wpt>
 </gpx>
